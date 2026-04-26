@@ -1,21 +1,8 @@
 import { useCartContext } from '../../context/CartContext.jsx'
 
-/**
- * NavBar — barre de navigation principale.
- * Composant fourni — ne pas modifier la structure HTML.
- *
- * Props :
- *   searchQuery    : string   — valeur courante de la recherche
- *   onSearchChange : function — appelée à chaque frappe
- *   onCartClick    : function — appelée au clic sur le bouton panier
- */
 export default function NavBar({ searchQuery, onSearchChange, onCartClick }) {
-  // =============================================================
-  // TODO Étape 6 — useContext
-  // Remplacer la ligne ci-dessous par :
-  //   const { cartCount } = useCartContext()
-  // =============================================================
-  const { cartCount } = { cartCount: 0 }
+  
+  const { cartCount } = useCartContext()
 
   return (
     <nav className="navbar navbar-dark bg-dark px-3 gap-3">
